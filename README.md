@@ -19,7 +19,9 @@ it, but it is not encrypted.
 
 ## Install
 
-The packages are for 64-bit Intel and AMD computers.
+Download the package for your system from the
+[latest release](https://github.com/santbohara/snote/releases/latest). The packages are
+for 64-bit Intel and AMD computers.
 
 | System | Command |
 | --- | --- |
