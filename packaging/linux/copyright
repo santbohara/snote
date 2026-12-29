@@ -1,0 +1,41 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: sNote
+Comment: sNote is a fork of KWrite, https://invent.kde.org/utilities/kate
+
+Files: *
+Copyright: 2000-2026 The Kate Authors
+           2026 The sNote Authors
+License: LGPL-2.0-or-later and LGPL-2.0-only and GPL-2.0-or-later and MIT
+Comment: The first lines of each source file name its authors and which of these
+ licenses it has. As a whole, sNote is under the GPL, version 2 or later.
+
+License: GPL-2.0-or-later
+ On Debian systems, the full text of the GNU General Public License version 2
+ is in /usr/share/common-licenses/GPL-2.
+
+License: LGPL-2.0-or-later
+ On Debian systems, the full text of the GNU Library General Public License
+ version 2 is in /usr/share/common-licenses/LGPL-2.
+
+License: LGPL-2.0-only
+ On Debian systems, the full text of the GNU Library General Public License
+ version 2 is in /usr/share/common-licenses/LGPL-2.
+
+License: MIT
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+ .
+ The above copyright notice and this permission notice shall be included in all
+ copies or substantial portions of the Software.
+ .
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.

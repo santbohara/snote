@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-FileCopyrightText: 2026 The sNote Authors
+     SPDX-License-Identifier: LGPL-2.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 22 22" version="1.1">
+ <defs>
+  <linearGradient id="note" x1="0" y1="1" x2="0" y2="21" gradientUnits="userSpaceOnUse">
+   <stop offset="0" stop-color="#1fc7a6"/>
+   <stop offset="1" stop-color="#128a75"/>
+  </linearGradient>
+ </defs>
+ <path d="M4,2 H18 a2,2 0 0 1 2,2 V15 L15,20 H4 a2,2 0 0 1 -2,-2 V4 a2,2 0 0 1 2,-2 Z" fill="url(#note)"/>
+ <path d="M15.5,6 H8.5 a2.5,2.5 0 0 0 0,5 H12.5 a2.5,2.5 0 0 1 0,5 H6.5" fill="none" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M20,15 H16 a1,1 0 0 0 -1,1 V20 Z" fill="#a5ead9"/>
+</svg>

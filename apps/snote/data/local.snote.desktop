@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=sNote
+GenericName=Text Editor
+Comment=Text editor that keeps your unsaved text
+Exec=snote %U
+Icon=snote
+MimeType=text/plain;
+Categories=Qt;KDE;Utility;TextEditor;
+Keywords=text;txt;editor;note;notepad;
+StartupNotify=true
+StartupWMClass=snote

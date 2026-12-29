@@ -1,0 +1,59 @@
+name: Packages
+
+# Tests the code, builds every Linux package, and tries each one on a clean
+# system. Used by both CI and Release, so a release can't meet untested steps.
+on:
+  workflow_call:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    # Fixed on purpose: packages work on this version of Debian and anything newer.
+    # Ubuntu 24.04 does not have the KDE libraries.
+    container: debian:13
+    steps:
+      - name: Install git
+        run: apt-get update -qq && apt-get install -y -qq --no-install-recommends git ca-certificates
+      - uses: actions/checkout@v7
+      - name: Install libraries and tools
+        run: bash packaging/linux/setup.sh
+      - name: Test
+        run: |
+          useradd --create-home builder
+          chown -R builder .
+          runuser -u builder -- env HOME=/home/builder bash packaging/linux/test.sh
+      - name: Package
+        run: bash packaging/linux/package.sh
+      - uses: actions/upload-artifact@v7
+        with:
+          name: linux
+          path: dist/*
+          if-no-files-found: error
+
+  try:
+    needs: build
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { kind: deb, image: "debian:13" }
+          - { kind: deb, image: "ubuntu:26.04" }
+          - { kind: rpm, image: "fedora:latest" }
+          - { kind: AppImage, image: "debian:13" }
+          - { kind: AppImage, image: "ubuntu:24.04" }
+    name: try ${{ matrix.kind }} on ${{ matrix.image }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/download-artifact@v8
+        with:
+          name: linux
+          path: dist
+      - run: docker run --rm -v "$PWD:/w:ro" -w /w ${{ matrix.image }} bash packaging/linux/smoke.sh ${{ matrix.kind }}

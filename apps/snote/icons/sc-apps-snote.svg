@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-FileCopyrightText: 2026 The sNote Authors
+     SPDX-License-Identifier: LGPL-2.0-or-later -->
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" version="1.1">
+ <defs>
+  <linearGradient id="note" x1="0" y1="5" x2="0" y2="43" gradientUnits="userSpaceOnUse">
+   <stop offset="0" stop-color="#1fc7a6"/>
+   <stop offset="1" stop-color="#128a75"/>
+  </linearGradient>
+ </defs>
+ <path d="M9,5 H39 a4,4 0 0 1 4,4 V32 L32,43 H9 a4,4 0 0 1 -4,-4 V9 a4,4 0 0 1 4,-4 Z" transform="translate(0,1)" fill="#0b5c50"/>
+ <path d="M9,5 H39 a4,4 0 0 1 4,4 V32 L32,43 H9 a4,4 0 0 1 -4,-4 V9 a4,4 0 0 1 4,-4 Z" fill="url(#note)"/>
+ <path d="M34,13.5 H18 a4.25,4.25 0 0 0 0,8.5 H30 a4.25,4.25 0 0 1 0,8.5 H14" transform="translate(0,1)" fill="none" stroke="#0b5c50" stroke-opacity="0.35" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M34,13.5 H18 a4.25,4.25 0 0 0 0,8.5 H30 a4.25,4.25 0 0 1 0,8.5 H14" fill="none" stroke="#ffffff" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M43,32 H35 a3,3 0 0 0 -3,3 V43 Z" fill="#a5ead9"/>
+</svg>
